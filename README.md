@@ -5,9 +5,9 @@
 
 # Michael Alexandre Schimitt Salvador
 
-#### Backend Developer · Artificial Intelligence student at PUCPR · Brazil
+#### Software Engineer specializing in AI · Artificial Intelligence student at PUCPR · Brazil
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Java+%C2%B7+Python+%C2%B7+C%2B%2B;Backend+APIs+and+Linux+developer+tools;Open+to+internships+and+junior+backend+roles" alt="Java, Python and C++. Open to internships and junior backend roles." />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Java+%C2%B7+Python+%C2%B7+C%2B%2B;AI+Engineering+and+backend+systems;Open+to+internships+and+junior+engineering+roles" alt="Java, Python and C++. AI Engineering and backend systems. Open to internships and junior engineering roles." />
 
 </div>
 
@@ -43,11 +43,11 @@
 
 ## 👋 Who I Am
 
-I'm a backend developer based in **Paraná, Brazil**, and I study **Artificial Intelligence at the Pontifical Catholic University of Paraná (PUCPR)**. I expect to graduate in **2028**.
+I'm a software engineer based in **Paraná, Brazil**. I study **Artificial Intelligence at the Pontifical Catholic University of Paraná (PUCPR)** and expect to graduate in **2028**.
 
 I work with **Java, Python and C++**. Two problems I enjoy working on are making a transfer safe to retry after a timeout and letting a developer test a game's achievement rules while the game is running.
 
-I'm currently **open to internships and junior backend roles**.
+I'm currently **open to internships and junior software engineering roles**.
 
 </td>
 <td width="40%" valign="top">
@@ -55,13 +55,15 @@ I'm currently **open to internships and junior backend roles**.
 ## ⚡ At a Glance
 
 ```yaml
-role:      Backend Developer
+role:      Software Engineer
+focus:     AI Engineering · Backend Systems
+education: Artificial Intelligence · PUCPR
 location:  Paraná, Brazil
 languages: Java · Python · C++ · SQL
 tools:     Spring Boot · PostgreSQL · SQLite
 testing:   Testcontainers · pytest · doctest
 platform:  Arch Linux
-open_to:   Internships · Junior Backend
+open_to:   Internships · Junior Engineering
 ```
 
 </td>
@@ -103,18 +105,6 @@ I'm developing a set of 60 achievements for *Twilight Syndrome: Tansaku-hen* on 
 <!-- ============================================================ -->
 ## 🧰 Tech Stack
 
-<div align="center">
-  <img src="https://techstack-generator.vercel.app/java-icon.svg" alt="java" width="58" height="58" />
-  &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/python-icon.svg" alt="python" width="58" height="58" />
-  &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/aws-icon.svg" alt="aws" width="58" height="58" />
-  &nbsp;&nbsp;
-  <img src="https://techstack-generator.vercel.app/docker-icon.svg" alt="docker" width="58" height="58" />
-</div>
-
-<br/>
-
 <table align="center">
 <tr>
 <td align="right" width="170"><b>🧠 Languages</b></td>
@@ -123,7 +113,6 @@ I'm developing a set of 60 achievements for *Twilight Syndrome: Tansaku-hen* on 
   <img src="https://go-skill-icons.vercel.app/api/icons?i=py&theme=dark&animate=true" width="48" height="48" alt="Python" />
   <img src="https://go-skill-icons.vercel.app/api/icons?i=cpp&theme=dark&animate=true" width="48" height="48" alt="C++" />
   <img src="https://go-skill-icons.vercel.app/api/icons?i=ts&theme=dark&animate=true" width="48" height="48" alt="TypeScript" />
-  <img src="https://go-skill-icons.vercel.app/api/icons?i=go&theme=dark&animate=true" width="48" height="48" alt="Go" />
   <img src="https://go-skill-icons.vercel.app/api/icons?i=bash&theme=dark&animate=true" width="48" height="48" alt="Bash" />
 </td>
 </tr>
@@ -153,7 +142,14 @@ I'm developing a set of 60 achievements for *Twilight Syndrome: Tansaku-hen* on 
 </tr>
 </table>
 
-I use Claude Code and Codex for implementation and cross-review. I review the diff, run the tests and decide what to merge.
+---
+
+## AI Engineering
+
+- In [Ayvu](https://github.com/MichaelAlexandreDev/ayvu), I integrated local models through Ollama and built a review flow where an LLM flags translation issues and the reader chooses which suggestions to apply.
+- For [Wallet API](https://github.com/MichaelAlexandreDev/wallet-api/blob/feat/ai-assistant/README.md#assistente-de-ia), I built a Spring AI assistant that uses tool calling to prepare transfers for user confirmation and structured outputs to categorize transactions. I added integration tests and model evaluations.
+
+I use Claude Code and Codex to implement and review changes. I review the diff, run the tests and decide what to merge.
 
 ---
 
@@ -168,17 +164,7 @@ I use Claude Code and Codex for implementation and cross-review. I review the di
 | **[Ayvu](https://github.com/MichaelAlexandreDev/ayvu)** | `Python` `SQLite` `Ollama` | A command-line EPUB translator that preserves images, links and formatting. It can translate locally and resume an interrupted book from its SQLite cache. |
 | **[cheevo-workbench](https://github.com/MichaelAlexandreDev/cheevo-workbench)** | `C++20` `SDL3` `Dear ImGui` | A native Linux tool for achievement authors. Run a game through libretro, watch its memory and test unlock conditions in the editor. |
 | **[Lume](https://github.com/MichaelAlexandreDev/Lume)** | `Java` | A programming language I built on the jlox interpreter from *Crafting Interpreters*. It infers types across modules and checks trait conflicts before execution. |
-| **[Tailwarden](https://github.com/MichaelAlexandreDev/tailwarden)** | `Go` `AWS` | Inventories AWS Lambda functions across regions and reports which regions failed when the inventory is incomplete. |
 | **[HookForge](https://github.com/MichaelAlexandreDev/hookforge)** | `Java` `Spring Boot` | Manages webhook endpoints and receives incoming events. |
-
-<div align="center">
-
-[![Wallet API](https://github-readme-stats.vercel.app/api/pin/?username=MichaelAlexandreDev&repo=wallet-api&theme=react&hide_border=true&bg_color=0D1117&icon_color=1DA1F2&title_color=58A6FF)](https://github.com/MichaelAlexandreDev/wallet-api)
-[![cheevo-workbench](https://github-readme-stats.vercel.app/api/pin/?username=MichaelAlexandreDev&repo=cheevo-workbench&theme=react&hide_border=true&bg_color=0D1117&icon_color=1DA1F2&title_color=58A6FF)](https://github.com/MichaelAlexandreDev/cheevo-workbench)
-[![Ayvu](https://github-readme-stats.vercel.app/api/pin/?username=MichaelAlexandreDev&repo=ayvu&theme=react&hide_border=true&bg_color=0D1117&icon_color=1DA1F2&title_color=58A6FF)](https://github.com/MichaelAlexandreDev/ayvu)
-[![Lume](https://github-readme-stats.vercel.app/api/pin/?username=MichaelAlexandreDev&repo=Lume&theme=react&hide_border=true&bg_color=0D1117&icon_color=1DA1F2&title_color=58A6FF)](https://github.com/MichaelAlexandreDev/Lume)
-
-</div>
 
 ---
 
@@ -189,14 +175,10 @@ I use Claude Code and Codex for implementation and cross-review. I review the di
 
 <div align="center">
 
-<img height="170em" src="https://github-readme-stats.vercel.app/api?username=MichaelAlexandreDev&custom_title=Michael%20Alexandre%20Schimitt%20Salvador%27s%20GitHub%20Stats&show_icons=true&theme=react&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=1DA1F2"/>
-<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MichaelAlexandreDev&layout=compact&langs_count=8&theme=react&hide_border=true&bg_color=0D1117&title_color=58A6FF"/>
-
 [![GitHub Streak](https://streak-stats.demolab.com?user=MichaelAlexandreDev&theme=react&hide_border=true&background=0D1117&ring=1DA1F2&fire=FFD700&currStreakLabel=58A6FF)](https://git.io/streak-stats)
 
 <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=MichaelAlexandreDev&theme=github_dark" width="100%" alt="profile summary"/>
 
-<img height="200em" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MichaelAlexandreDev&theme=github_dark" alt="repos per language"/>
 <img height="200em" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=MichaelAlexandreDev&theme=github_dark&utcOffset=-3" alt="productive time"/>
 
 </div>
@@ -281,7 +263,7 @@ Expected graduation in 2028
 <!-- ============================================================ -->
 <div align="center">
 
-**_Thanks for visiting — feel free to reach out about backend roles or internships._**
+**_Feel free to reach out about software engineering roles or internships._**
 
 ⭐️ If you find my work useful, consider [following](https://github.com/MichaelAlexandreDev) or starring a repo.
 
