@@ -216,10 +216,12 @@ Global rank **8,005**
 </td>
 <td width="33%" valign="top" align="center">
 
-### 📜 Certification
-**Oracle Agentic AI** <br>
-**Foundations Associate** <br>
-2026
+### 📜 Certification & Coursework
+**DataCamp certification** <br>
+[AI Engineer for Developers Associate](https://www.datacamp.com/certification/ai-engineer-for-developers-associate)
+
+**Harvard · In progress** <br>
+[CS50x](https://cs50.harvard.edu/x/) and [CS50 AI](https://cs50.harvard.edu/ai/)
 
 </td>
 <td width="33%" valign="top" align="center">
@@ -237,7 +239,7 @@ Expected graduation in 2028
 
 - **Anthropic Academy** · Claude Code in Action and Introduction to Model Context Protocol.
 - **EmbarkX (Udemy)** · Java Spring Boot Full Stack: eCommerce Project Masterclass (93 hours).
-- **In progress** · Harvard's CS50x and CS50 AI, and the Hugging Face AI Agents Course.
+- **Hugging Face** · AI Agents Course (in progress).
 
 <div align="center">
 
