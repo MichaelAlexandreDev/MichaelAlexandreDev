@@ -21,6 +21,9 @@
 [![Portfólio PT](https://img.shields.io/badge/Portf%C3%B3lio%20PT-1A1A2E?style=for-the-badge&logo=githubpages&logoColor=white)](https://michaelalexandredev.github.io/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:michaelsralt@gmail.com)
 
+[![Currículo PT](https://img.shields.io/badge/Curr%C3%ADculo%20PT-58A6FF?style=for-the-badge&logo=readthedocs&logoColor=white)](https://michaelalexandredev.github.io/resumes/pt-br/curriculo.pdf)
+[![Resume EN](https://img.shields.io/badge/Resume%20EN-58A6FF?style=for-the-badge&logo=readthedocs&logoColor=white)](https://michaelalexandredev.github.io/resumes/en/resume.pdf)
+
 ![Profile Views](https://komarev.com/ghpvc/?username=MichaelAlexandreDev&label=Profile%20Views&color=0077B5&style=for-the-badge)
 [![Followers](https://img.shields.io/github/followers/MichaelAlexandreDev?label=Followers&style=for-the-badge&color=0077B5&logo=github)](https://github.com/MichaelAlexandreDev?tab=followers)
 
@@ -160,8 +163,8 @@ I use Claude Code and Codex to implement and review changes. I review the diff, 
 
 | 🔗 Project | 🛠️ Stack | 📝 What it does |
 |:---|:---|:---|
-| **[Wallet API](https://github.com/MichaelAlexandreDev/wallet-api)** | `Java 21` `Spring Boot` `PostgreSQL` | An idempotency key lets clients retry a transfer after a timeout. Ordered row locks prevent concurrent requests from spending the same balance twice. I test both cases against PostgreSQL with Testcontainers. |
 | **[Ayvu](https://github.com/MichaelAlexandreDev/ayvu)** | `Python` `SQLite` `Ollama` | A command-line EPUB translator that preserves images, links and formatting. It can translate locally and resume an interrupted book from its SQLite cache. |
+| **[Wallet API](https://github.com/MichaelAlexandreDev/wallet-api)** | `Java 21` `Spring Boot` `PostgreSQL` | An idempotency key lets clients retry a transfer after a timeout. Ordered row locks prevent concurrent requests from spending the same balance twice. I test both cases against PostgreSQL with Testcontainers. |
 | **[cheevo-workbench](https://github.com/MichaelAlexandreDev/cheevo-workbench)** | `C++20` `SDL3` `Dear ImGui` | A native Linux tool for achievement authors. Run a game through libretro, watch its memory and test unlock conditions in the editor. |
 | **[Lume](https://github.com/MichaelAlexandreDev/Lume)** | `Java` | A programming language I built on the jlox interpreter from *Crafting Interpreters*. It infers types across modules and checks trait conflicts before execution. |
 | **[HookForge](https://github.com/MichaelAlexandreDev/hookforge)** | `Java` `Spring Boot` | Manages webhook endpoints and receives incoming events. |
