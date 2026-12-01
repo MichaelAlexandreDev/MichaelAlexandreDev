@@ -5,7 +5,7 @@
 
 # Michael Alexandre Schimitt Salvador
 
-#### Backend Developer · Artificial Intelligence student at PUCPR · Rolândia, Brazil
+#### Backend Developer · Artificial Intelligence student at PUCPR · Brazil
 
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=750&height=50&lines=Java+%C2%B7+Python+%C2%B7+C%2B%2B;Backend+APIs+and+Linux+developer+tools;Open+to+internships+and+junior+backend+roles" alt="Java, Python and C++. Open to internships and junior backend roles." />
 
@@ -43,7 +43,7 @@
 
 ## 👋 Who I Am
 
-I'm a backend developer based in **Rolândia, Paraná, Brazil**, and I study **Artificial Intelligence at the Pontifical Catholic University of Paraná (PUCPR)**. I expect to graduate in **2028**.
+I'm a backend developer based in **Paraná, Brazil**, and I study **Artificial Intelligence at the Pontifical Catholic University of Paraná (PUCPR)**. I expect to graduate in **2028**.
 
 I work with **Java, Python and C++**. Two problems I enjoy working on are making a transfer safe to retry after a timeout and letting a developer test a game's achievement rules while the game is running.
 
@@ -56,7 +56,7 @@ I'm currently **open to internships and junior backend roles**.
 
 ```yaml
 role:      Backend Developer
-location:  Rolândia, Paraná, Brazil
+location:  Paraná, Brazil
 languages: Java · Python · C++ · SQL
 tools:     Spring Boot · PostgreSQL · SQLite
 testing:   Testcontainers · pytest · doctest
