@@ -84,9 +84,9 @@ open_to:   Internships · Junior Engineering
 <tr>
 <td width="50%" valign="top">
 
-### Harpya Labs
+### Software for retail and automotive businesses
 
-I founded Harpya Labs to build software for businesses in northern Paraná. For clothing stores and car dealerships, I developed inventory tools, sales reports and React catalogs that let customers place orders through WhatsApp. For clothing retailers, I also automated order taking during live sales.
+I built inventory tools, sales reports and React catalogs with WhatsApp ordering for clothing stores and car dealerships in northern Paraná. I also automated order taking during live sales for clothing retailers.
 
 </td>
 <td width="50%" valign="top">
